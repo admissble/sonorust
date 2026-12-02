@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Sonorust
+GenericName=Music Player
+Comment=Native YouTube Music client
+Exec=sonorust %u
+Icon=sonorust
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=youtube;music;player;
+StartupWMClass=sonorust
+MimeType=x-scheme-handler/sonorust;
